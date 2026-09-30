@@ -143,6 +143,8 @@ async function cargarResenas() {
 
         function crearTarjeta(resena) {
 
+            if (resena.rating < 4) return;
+
             const estrellas =
                 "★".repeat(Number(resena.rating) || 0);
 
